@@ -1,0 +1,17 @@
+fileFormatVersion: 2
+guid: ff494b3bda691a34ca218a413b501725
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences:
+  - tex: {instanceID: 0}
+  - doorU: {instanceID: 0}
+  - doorD: {instanceID: 0}
+  - doorL: {instanceID: 0}
+  - doorR: {instanceID: 0}
+  - doorWall: {instanceID: 0}
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

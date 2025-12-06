@@ -1,0 +1,37 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4c73d5e4abfc2584e9d17fa6b51f3c28, type: 3}
+  m_Name: Inicio
+  m_EditorClassIdentifier: 
+  npcName: Achan
+  messages:
+  - charSprite: {fileID: 21300000, guid: 57d5cb1c4fa4dc9478ea11dd6e4df209, type: 3}
+    audio: {fileID: 8300000, guid: f50a50a315ec2964aa85a2f6c67869bc, type: 3}
+    messageText: Ei, tu acorda! Anda, acorda por favor!
+    responses:
+    - responseText: Uhh...? Q-Quem me chama...?
+  - charSprite: {fileID: 21300000, guid: 57d5cb1c4fa4dc9478ea11dd6e4df209, type: 3}
+    audio: {fileID: 8300000, guid: f50a50a315ec2964aa85a2f6c67869bc, type: 3}
+    messageText: Sou eu a Achan, sabes quem sou certo? A manager de Hololive?
+    responses:
+    - responseText: Ah! Tu.
+  - charSprite: {fileID: 21300000, guid: 57d5cb1c4fa4dc9478ea11dd6e4df209, type: 3}
+    audio: {fileID: 8300000, guid: f50a50a315ec2964aa85a2f6c67869bc, type: 3}
+    messageText: "Esperava uma rea\xE7\xE3o melhor... Mas agora n\xE3o temos tempo
+      a perder, precisamos mesmo da\ntua ajuda."
+    responses:
+    - responseText: "Quem \xE9 que precisa da minha ajuda afinal? E que ajuda?"
+  - charSprite: {fileID: 21300000, guid: 57d5cb1c4fa4dc9478ea11dd6e4df209, type: 3}
+    audio: {fileID: 0}
+    messageText: "Isso n\xE3o intressa, estamos mesmo sem tempo. Eu depois explico
+      pelo caminho.\nAceitas vir?"
+    responses: []

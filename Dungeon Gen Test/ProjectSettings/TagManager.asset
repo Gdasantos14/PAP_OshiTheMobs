@@ -1,0 +1,72 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!78 &1
+TagManager:
+  serializedVersion: 2
+  tags:
+  - doorTop
+  - doorBot
+  - doorLeft
+  - doorRight
+  - trapDoor
+  - Chest
+  - Drop
+  - Key
+  - Bomb
+  - Coin
+  - RoomMap
+  - Totty
+  - Enemy
+  - Boss
+  - Diamond
+  - Changes
+  - Item
+  - Object
+  - Wall
+  - Hitbox
+  - ShopItem
+  - Carrot
+  - Pause
+  - ShopTxt
+  - Canvas
+  - ItemTxt
+  - Shop
+  - EnemyBullet
+  - Tako
+  layers:
+  - Default
+  - TransparentFX
+  - Ignore Raycast
+  - 
+  - Water
+  - UI
+  - Map
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  m_SortingLayers:
+  - name: Default
+    uniqueID: 0
+    locked: 0

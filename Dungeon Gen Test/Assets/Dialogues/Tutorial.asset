@@ -1,0 +1,104 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4c73d5e4abfc2584e9d17fa6b51f3c28, type: 3}
+  m_Name: Tutorial
+  m_EditorClassIdentifier: 
+  npcName: Achan
+  messages:
+  - charSprite: {fileID: 21300000, guid: 4edf1e7bb05d5934db5aa93919951f76, type: 3}
+    audio: {fileID: 0}
+    messageText: Vou agora ensinar-te como tudo funciona por aqui.
+    responses: []
+  - charSprite: {fileID: 21300000, guid: 4edf1e7bb05d5934db5aa93919951f76, type: 3}
+    audio: {fileID: 0}
+    messageText: "Estamos no andar zero e o nosso objetivo \xE9 chegar ao\nterceiro
+      andar."
+    responses: []
+  - charSprite: {fileID: 21300000, guid: 4edf1e7bb05d5934db5aa93919951f76, type: 3}
+    audio: {fileID: 0}
+    messageText: 'Para tal temos de derrotar o CHEFE dos monstros de cada
+
+      andar,
+      que se encontra na sua sala especial.'
+    responses: []
+  - charSprite: {fileID: 21300000, guid: 4edf1e7bb05d5934db5aa93919951f76, type: 3}
+    audio: {fileID: 0}
+    messageText: 'Existem 3 tipos de salas especiais: A sala dos itens, a loja
+
+      e
+      a sala do chefe.'
+    responses: []
+  - charSprite: {fileID: 21300000, guid: 4edf1e7bb05d5934db5aa93919951f76, type: 3}
+    audio: {fileID: 0}
+    messageText: "A sala dos itens ter\xE1 2 itens para ficares mais forte.\nNa loja
+      podes comprar itens repetidamente \xE0 tua escolha"
+    responses: []
+  - charSprite: {fileID: 21300000, guid: 4edf1e7bb05d5934db5aa93919951f76, type: 3}
+    audio: {fileID: 0}
+    messageText: "Ao apanhares itens ficas mais forte e podes ver as tuas\nestat\xEDsticas
+      aqui na esquerda."
+    responses: []
+  - charSprite: {fileID: 21300000, guid: 4edf1e7bb05d5934db5aa93919951f76, type: 3}
+    audio: {fileID: 0}
+    messageText: "Vais encontrar tamb\xE9m ba\xFAs que tenhem drops\ncomo: bombas,
+      moedas ou chaves."
+    responses: []
+  - charSprite: {fileID: 21300000, guid: 4edf1e7bb05d5934db5aa93919951f76, type: 3}
+    audio: {fileID: 0}
+    messageText: 'No canto superior esquerdo podes ver a tua vida.
+
+      Neste momento
+      tens 5 de vida.'
+    responses: []
+  - charSprite: {fileID: 21300000, guid: 4edf1e7bb05d5934db5aa93919951f76, type: 3}
+    audio: {fileID: 0}
+    messageText: "Os dois tri\xE2ngulos mais \xE0 esquerda representam\n2 de vida.
+      O outro apenas 1."
+    responses: []
+  - charSprite: {fileID: 21300000, guid: 4edf1e7bb05d5934db5aa93919951f76, type: 3}
+    audio: {fileID: 0}
+    messageText: 'Finalmente no canto superior direito tens
+
+      o mapa deste andar.'
+    responses: []
+  - charSprite: {fileID: 21300000, guid: 4edf1e7bb05d5934db5aa93919951f76, type: 3}
+    audio: {fileID: 0}
+    messageText: "O mapa apenas tem as salas que j\xE1 exploraste.\nPara veres o
+      mapa todo tens de passar por\ntodas as salas primeiro."
+    responses: []
+  - charSprite: {fileID: 21300000, guid: 4edf1e7bb05d5934db5aa93919951f76, type: 3}
+    audio: {fileID: 0}
+    messageText: 'Passando agora para os controlos.
+
+      Utiliza o WASD para andar
+      e as setas para disparar.'
+    responses: []
+  - charSprite: {fileID: 21300000, guid: 4edf1e7bb05d5934db5aa93919951f76, type: 3}
+    audio: {fileID: 0}
+    messageText: "Se tiveres algum obst\xE1culo a incomodar usa\numa bomba clicando
+      na tecla E"
+    responses: []
+  - charSprite: {fileID: 21300000, guid: 4edf1e7bb05d5934db5aa93919951f76, type: 3}
+    audio: {fileID: 0}
+    messageText: 'Quando tiveres de fazer uma pausa para beber
+
+      um pouco ou
+      apanhar ar fresco (faz bem)
+
+      Clica na tecla F e vai aparecer o menu de
+      pausa.'
+    responses: []
+  - charSprite: {fileID: 21300000, guid: 4edf1e7bb05d5934db5aa93919951f76, type: 3}
+    audio: {fileID: 0}
+    messageText: "Acho que n\xE3o h\xE1 mais nada que eu te possa ensinar.\nVou te
+      dar umas moedas e uma bomba.\nBoa sorte a\xED dentro, estamos a contar contigo.\n"
+    responses: []
